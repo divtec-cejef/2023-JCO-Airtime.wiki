@@ -40,5 +40,5 @@ Il existe des paramètres général que l'on peut ajouter à tout tag.
 Ceci peut être fait en mettant un point d'interrogation à la fin du tag de base, suivit par les paramètres général. Si on souhaite en ajouter plusieurs, il faut les séparer par le signe "&".
 
 Voici les paramètres général:
-* Anim: Ce paramètre permet de créer un Sprite animé. Pour que celui-ci fonctionne comme il faut, l'image du Sprites doit contenir tout les frames de l'animation. Ensuite, le mot clé "Anim" doit être suivit par ":" ainsi que les durées de chaque frame de l'animation en millisecondes, séparé par une virgule.  
+* Anim: Ce paramètre permet de créer un Sprite animé. Pour que celui-ci fonctionne comme il faut, l'image du Sprite doit contenir tout les frames de l'animation. Ensuite, le mot clé "Anim" doit être suivit par ":" ainsi que les durées de chaque frame de l'animation en millisecondes, séparé par une virgule.  
 Ex: "KillZone?Anim:50,50" -> Une zone de mort avec une images animé contenant 2 frames qui s'affichent 50ms chacune.
