@@ -26,13 +26,13 @@ Le tag d'un Sprite définit le type de Sprite généré.
 Voici une liste des Sprites que l'on peut générer avec leur tag et leurs paramètres:
 * Player : Cré un joueur.
 * DirectionalCollider : Cré un Sprite avec des collisions d'entité directionnel.
-  * -TopBottomLeftRight: Les mots clé top, bottom, left, right définissent quel coté du Sprites ont des collisions. 
+  * -TopBottomLeftRight: Les mots clé top, bottom, left, right définissent quel coté du Sprites ont des collisions. Si le mot clé est présent, la direction correspondante bloque les entités comme le joueur.
 * BlockAll: Cré un Sprite qui bloque tout autres Sprite ou entité.
 * KillZone: Cré un Sprite qui tue le joueur lorsqu'il entre en contacte avec celui-ci.
 * LevelTrigger: Cré un Sprite qui charge un autre niveau lorsque le joueur entre en contacte avec celui-ci.
   * -[LevelName]: Le nom du niveau à charger
 
-Si le tag n'est d'aucune de ces catégories, un Sprites est généré avec qui aura comme type de collision le nom du tag.
+Si le tag n'est d'aucune de ces catégories, un Sprites est généré avec qui aura comme type de collision le nom du tag.  
 Si le tag est vide, un Sprite sans collisions est généré.
 
 ### Paramètres général
