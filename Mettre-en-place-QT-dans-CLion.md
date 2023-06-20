@@ -15,6 +15,7 @@ Vérifiez que la version de QT du chemin correspond à la version installé.
 A la racine du projet, CLion devrais avoir créé automatiquement un fichier appelé CMakeList.txt. Si ceci n'est pas le cas, créez le manuellement.
 
 Dans ce fichier doivent se trouver les informations suivantes:
+Veillez à compléter les informations entre crochet [].
 ```
 cmake_minimum_required(VERSION 3.24)
 
@@ -55,7 +56,7 @@ include_directories(src)
 
 # List of the source files
 add_executable([project-name]
-        src/example.cpp src/example.h)
+        [src/example.cpp src/example.h])
 
 # Link the libraries
 target_link_libraries([project-name]
