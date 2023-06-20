@@ -38,7 +38,7 @@ set(CMAKE_AUTORCC ON)
 set(CMAKE_AUTOUIC ON)
 
 # Set the project name
-project(2023-JCO-Airtime LANGUAGES CXX)
+project([project-name] LANGUAGES CXX)
 
 # Plugins
 find_package(Qt6 COMPONENTS
@@ -53,32 +53,11 @@ find_package(Qt6 COMPONENTS
 include_directories(src)
 
 # List of the source files
-add_executable(2023-JCO-Airtime
-        src/2023-JCO-Airtime.pro
-        src/gamecanvas.cpp src/gamecanvas.h
-        src/gamecore.cpp src/gamecore.h
-        src/gamescene.cpp src/gamescene.h
-        src/gameview.cpp src/gameview.h
-        src/main.cpp
-        src/mainfrm.cpp src/mainfrm.h src/mainfrm.ui
-        src/resources.cpp src/resources.h
-        src/sprite.cpp src/sprite.h
-        src/spritetickhandler.cpp src/spritetickhandler.h
-        src/utilities.cpp src/utilities.h
-        src/Player.cpp src/Player.h
-        src/PhysicsEntity.cpp src/PhysicsEntity.h
-        src/AdvancedCollisionSprite.cpp src/AdvancedCollisionSprite.h
-        src/DirectionalEntityCollider.cpp src/DirectionalEntityCollider.h
-        src/LevelLoader.cpp src/LevelLoader.h
-        src/AnimatedSprite.cpp src/AnimatedSprite.h
-        src/LevelTrigger.cpp src/LevelTrigger.h
-        src/Collectible.cpp src/Collectible.h
-        src/DashRefill.cpp src/DashRefill.h
-        src/Particle.cpp src/Particle.h
-        src/MovingPlatform.cpp src/MovingPlatform.h src/Menu.cpp src/Menu.h)
+add_executable([project-name]
+        src/example.cpp src/example.h)
 
 # Link the libraries
-target_link_libraries(2023-JCO-Airtime
+target_link_libraries([project-name]
         Qt::Core
         Qt::Gui
         Qt6::Widgets
