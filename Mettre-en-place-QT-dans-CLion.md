@@ -15,7 +15,7 @@ Vérifiez que la version de QT du chemin correspond à la version installé.
 A la racine du projet, CLion devrais avoir créé automatiquement un fichier appelé CMakeList.txt. Si ceci n'est pas le cas, créez le manuellement.
 
 Dans ce fichier doivent se trouver les informations suivantes:
-`cmake_minimum_required(VERSION 3.24)
+<code>cmake_minimum_required(VERSION 3.24)
 
 set(UIS src/mainfrm.ui)
 
@@ -117,4 +117,4 @@ if (WIN32)
                 "$<TARGET_FILE_DIR:${PROJECT_NAME}>")
     endforeach (QT_LIB)
 endif ()
-`
+</code>
